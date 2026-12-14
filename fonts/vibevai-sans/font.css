@@ -1,0 +1,12 @@
+/*
+Font Name: VibeVai Sans
+Weights: 400, 500, 600, 700, 800
+*/
+@font-face {
+  font-family: "vibevai-sans";
+  src: url("VibeVaiSans-Variable.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0020-007E,U+00A0,U+00B7,U+00D7,U+0E01-0E3A,U+0E3F-0E5B;
+}

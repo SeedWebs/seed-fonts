@@ -58,6 +58,7 @@ The following bundled fonts are used under open licenses. Each font folder conta
 * IBM Plex Thai by IBM Corp.: SIL Open Font License 1.1
 * Noto Sans Thai and Noto Serif Thai by Google: SIL Open Font License 1.1
 * Sarabun by The Sarabun Project Authors: SIL Open Font License 1.1
+* VibeVai Sans, modified from Poppins (The Poppins Project Authors) and Google Sans Thai Loopless (The Google Sans Project Authors): SIL Open Font License 1.1. See TRADEMARKS.md in the font folder.
 * CS PraJad and CS Chatthai UI by Chanok Samiti: Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/), converted to WOFF2
 
 == Screenshots ==

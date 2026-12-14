@@ -314,6 +314,10 @@ function seed_fonts_get_fonts()
             "font"    => "Noto Sans Thai",
             "weights" => array( 100, 200, 300, 400, 500, 600, 700, 800, 900)
         ),
+        "vibevai-sans" => array(
+            "font"    => "VibeVai Sans",
+            "weights" => array( 400, 500, 600, 700, 800 )
+        ),
         "cloud" => array(
             "font"    => "Cloud",
             "weights" => array( 300, 700 )
